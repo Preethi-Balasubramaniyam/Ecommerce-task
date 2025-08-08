@@ -1,0 +1,82 @@
+.cartPage h1{
+    text-align: center;
+    margin: 20px 0;
+    
+}
+.carts{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 40px;
+    margin: 20px 40px;
+}
+.cart {
+    margin: 20px !important;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 20px 0 0 0;
+    margin: 80px auto;
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+}
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  padding: 10px;
+  border-bottom: 1px solid var(--foreground);
+}
+.cartLeft {
+  display: flex;
+  align-items: center;
+}
+.cartdetails {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+}
+.cartdetails h2{
+    margin: 20px 0;
+}
+.cartdetails p {
+  margin: 5px 0;
+}
+.cartbutton {
+    width: 100%;
+    padding: 0;
+    background: none;
+    border: none;
+    margin-top: auto;
+}
+.cartbutton button {
+    width: 100%;
+    padding: 18px 0 18px 0;
+    background-color: #1696a7;
+    color: #fff;
+    border: none;
+    border-radius: 0 0 24px 24px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    box-shadow: none;
+    transition: background 0.2s;
+    letter-spacing: 0.5px;
+    margin-top: 0;
+    position: relative;
+    bottom: 0;
+}
+.cartbutton button:hover {
+    background-color: #117a8b;
+}
+.cartImage {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px 40px;
+}
